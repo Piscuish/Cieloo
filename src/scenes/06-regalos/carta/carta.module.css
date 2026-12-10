@@ -1,0 +1,184 @@
+/* Papel de la carta: crema con textura delicada, luz cálida y borde pixelado.
+   Está por encima del lienzo: flores, pétalos y peluches nunca tapan el texto. */
+.paper {
+  --top: max(84px, calc(env(safe-area-inset-top) + 11vh));
+  --bottom: 112px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: var(--top);
+  margin: 0 auto;
+  width: min(84vw, 470px);
+  max-height: calc(100% - var(--top) - var(--bottom));
+  box-sizing: border-box;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #e48aab transparent;
+  color: #3b2416;
+  background-color: #fbf1dc;
+  background-image:
+    radial-gradient(ellipse 70% 55% at 50% 30%, rgba(255, 255, 255, 0.6), transparent 70%),
+    radial-gradient(ellipse at 50% 50%, transparent 58%, rgba(205, 150, 105, 0.22) 100%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.55 0 0 0 0 0.38 0 0 0 0 0.25 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");
+  box-shadow:
+    0 0 0 3px #f3dcb8,
+    0 0 0 6px #b77a66,
+    0 0 0 9px rgba(243, 165, 196, 0.55),
+    0 16px 44px rgba(0, 0, 0, 0.5),
+    0 0 70px rgba(255, 190, 140, 0.35);
+  transform: scale(0.5, 0.02);
+  opacity: 0;
+  pointer-events: none;
+}
+.paper:focus-visible {
+  outline: 3px solid #6fd6ff;
+  outline-offset: 12px;
+}
+/* despliegue: primero se abre a lo ancho y luego baja como un papel doblado */
+.open {
+  animation: unfold 1.3s cubic-bezier(0.25, 0.8, 0.3, 1) forwards;
+  pointer-events: auto;
+}
+.open::before {
+  /* pliegues que se desvanecen al terminar de desplegarse */
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    transparent 32%,
+    rgba(160, 110, 70, 0.18) 33%,
+    transparent 35%,
+    transparent 65%,
+    rgba(160, 110, 70, 0.18) 66%,
+    transparent 68%
+  );
+  animation: crease 2.6s ease-out forwards;
+}
+.inner {
+  padding: 22px 22px 20px;
+  opacity: 0;
+}
+.open .inner {
+  animation: textIn 0.9s ease-out 0.9s forwards;
+}
+.head {
+  margin: 0;
+  text-align: center;
+  font-size: clamp(21px, 5.6vw, 27px);
+  font-weight: 600;
+  color: #b3265a;
+}
+.divider {
+  height: 9px;
+  margin: 8px auto 14px;
+  width: 70%;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 6' shape-rendering='crispEdges'%3E%3Cpath fill='%23ef618d' d='M1 0h2v1h1V0h2v1h1v2H6v1H5v1H4v1H3V5H2V4H1V3H0V1h1z'/%3E%3C/svg%3E")
+      center / 11px 9px no-repeat,
+    linear-gradient(90deg, transparent, #e9a6bd 20%, #e9a6bd 42%, transparent 42%, transparent 58%, #e9a6bd 58%, #e9a6bd 80%, transparent)
+      center / 100% 2px no-repeat;
+  image-rendering: pixelated;
+}
+.body {
+  margin: 0 0 0.85em;
+  font-size: clamp(16px, 4.4vw, 19px);
+  line-height: 1.52;
+}
+.sign {
+  margin: 1em 0 0;
+  text-align: right;
+  font-size: clamp(18px, 4.9vw, 22px);
+  font-weight: 600;
+  color: #b3265a;
+}
+/* indicador discreto de que hay más texto (no tapa líneas: va en la esquina) */
+.more {
+  position: sticky;
+  bottom: 6px;
+  margin: -30px 8px 0 auto;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #f3a5c4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 5' shape-rendering='crispEdges'%3E%3Cpath fill='%235a0f2e' d='M0 0h1v1h1v1h1v1h1V2h1V1h1V0h1v1H6v1H5v1H4v1H3V3H2V2H1V1H0z'/%3E%3C/svg%3E")
+    center / 12px 9px no-repeat;
+  box-shadow: 0 0 0 2px #fff3dd;
+  pointer-events: none;
+  animation: nudge 1.6s ease-in-out infinite;
+}
+.more[hidden] {
+  display: none;
+}
+@media (min-width: 720px) {
+  .paper {
+    --top: max(92px, 13vh);
+    --bottom: 112px;
+    width: min(62vw, 520px);
+  }
+  .inner {
+    padding: 28px 34px 24px;
+  }
+}
+/* pantallas bajas (móvil en horizontal): más papel y menos margen */
+@media (max-height: 520px) {
+  .paper {
+    --top: 30px;
+    --bottom: 30px;
+    width: min(62vw, 560px);
+  }
+  .inner {
+    padding: 16px 24px 14px;
+  }
+}
+@keyframes unfold {
+  0% {
+    transform: scale(0.5, 0.02);
+    opacity: 0;
+  }
+  30% {
+    transform: scale(1, 0.03);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1, 1);
+    opacity: 1;
+  }
+}
+@keyframes crease {
+  0%,
+  45% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes textIn {
+  to {
+    opacity: 1;
+  }
+}
+@keyframes nudge {
+  50% {
+    transform: translateY(3px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .open {
+    animation: none;
+    transform: none;
+    opacity: 1;
+  }
+  .open::before {
+    display: none;
+  }
+  .open .inner {
+    animation: none;
+    opacity: 1;
+  }
+  .more {
+    animation: none;
+  }
+}

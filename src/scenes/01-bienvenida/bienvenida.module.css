@@ -1,0 +1,119 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 20px;
+  text-align: center;
+  pointer-events: none;
+  z-index: 5;
+}
+.saludo {
+  margin: 0;
+  margin-top: 26vh;
+  font-weight: 600;
+  font-size: clamp(34px, 11vw, 64px);
+  letter-spacing: 0.02em;
+  color: #fff3dd;
+  text-shadow:
+    0 0 18px rgba(243, 165, 196, 0.45),
+    3px 3px 0 #3a0f24;
+}
+.saludo span {
+  display: inline-block;
+  opacity: 0;
+  white-space: pre;
+  animation: letter 0.9s ease-out forwards;
+}
+.sub {
+  margin: 14px 0 0;
+  font-size: clamp(17px, 5vw, 24px);
+  color: #f3a5c4;
+  opacity: 0;
+  animation: rise 1.2s ease-out var(--t2) forwards;
+}
+.ins {
+  position: absolute;
+  top: calc(60% + 64px);
+  margin: 0;
+  font-size: clamp(14px, 4vw, 17px);
+  color: #b8d9ec;
+  opacity: 0;
+  animation:
+    rise 1s ease-out var(--t3) forwards,
+    breathe 2.6s ease-in-out calc(var(--t3) + 1s) infinite;
+}
+.heart {
+  position: absolute;
+  left: 50%;
+  width: 112px;
+  height: 112px;
+  transform: translate(-50%, -50%);
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+  border-radius: 50%;
+  -webkit-tap-highlight-color: transparent;
+}
+.heart:focus-visible {
+  outline: 3px dashed #6fd6ff;
+  outline-offset: 2px;
+}
+.ready {
+}
+.leaving .saludo,
+.leaving .sub,
+.leaving .ins {
+  animation: out 0.9s ease-in forwards !important;
+}
+.leaving .saludo span {
+  opacity: 1;
+  animation: none;
+}
+@keyframes letter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+    filter: blur(2px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes breathe {
+  50% {
+    opacity: 0.55;
+  }
+}
+@keyframes out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .saludo span,
+  .sub,
+  .ins {
+    animation: none !important;
+    opacity: 1;
+  }
+}

@@ -1,0 +1,95 @@
+@import '@fontsource/dancing-script/600.css';
+
+/* Textos arriba, sobre la copa del árbol: nunca tapan el sol ni el paisaje central. */
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: calc(max(14px, env(safe-area-inset-top)) + 2.2vh) 16px 0;
+  text-align: center;
+}
+/* velo suave detrás de los textos para que se lean sobre la copa y el cielo rosado */
+.overlay::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: min(760px, 110vw);
+  height: clamp(110px, 19vh, 200px);
+  transform: translateX(-50%);
+  background: radial-gradient(ellipse 50% 60% at 50% 38%, rgba(52, 24, 56, 0.5), rgba(52, 24, 56, 0.22) 55%, transparent 75%);
+  opacity: 0;
+  animation: veil 3s ease-out var(--t-title) forwards;
+  z-index: -1;
+}
+.title {
+  margin: 0;
+  font-weight: 600;
+  font-size: clamp(30px, 8.6vw, 54px);
+  letter-spacing: 0.02em;
+  color: #fff6e6;
+  text-shadow:
+    0 0 18px rgba(255, 196, 140, 0.55),
+    0 2px 0 #4a2a44,
+    2px 3px 0 rgba(40, 20, 40, 0.55);
+  opacity: 0;
+  animation: in 3.2s ease-out var(--t-title) forwards;
+}
+.phrase {
+  margin: 2px 0 0;
+  font-family: 'Dancing Script', 'Pixelify Sans', cursive;
+  font-weight: 600;
+  font-size: clamp(22px, 6.4vw, 38px);
+  color: #fff0f4;
+  text-shadow:
+    0 0 2px #5a1f44,
+    0 0 4px rgba(90, 31, 68, 0.9),
+    0 2px 0 #4a1a3a,
+    0 0 16px rgba(255, 160, 200, 0.55);
+  opacity: 0;
+  animation: in 3.6s ease-out var(--t-phrase) forwards;
+}
+/* móvil en horizontal / pantallas bajas: textos más pequeños para no bajar hasta el sol */
+@media (max-height: 520px) {
+  .overlay {
+    padding-top: max(8px, env(safe-area-inset-top));
+  }
+  .title {
+    font-size: clamp(20px, 6.4vh, 30px);
+  }
+  .phrase {
+    font-size: clamp(17px, 5.2vh, 24px);
+    margin-top: 0;
+  }
+}
+@keyframes veil {
+  to {
+    opacity: 1;
+  }
+}
+@keyframes in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+    filter: blur(3px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .title,
+  .phrase,
+  .overlay::before {
+    animation: none !important;
+    opacity: 1;
+  }
+}

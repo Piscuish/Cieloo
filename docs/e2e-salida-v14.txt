@@ -1,0 +1,115 @@
+
+Running 77 tests using 3 workers
+
+  ok  2 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 01a-bienvenida (5.5s)
+  ok  4 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 01b-particulas (9.2s)
+  ok  5 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 02a-descenso (3.9s)
+  ok  6 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 02b-atrapa (10.5s)
+  ok  7 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 03-declaracion (5.2s)
+  ok  8 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 03b-me-gustas (4.7s)
+  ok  9 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 04-pregunta (4.2s)
+  ok 10 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 05a-abrazo (6.3s)
+  ok 11 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 05b-celebracion (11.2s)
+  ok 12 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 06a-caja (2.6s)
+  x   3 [chromium] › tests\e2e\flujo.spec.ts:52:3 › flujo completo › «Siii ♡»: de principio a fin, con regalos automáticos, carta legible y final del columpio (1.1m)
+  ok 13 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 06b-flores (5.9s)
+  ok 15 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 06c-entrega-ramo (8.3s)
+  ok 16 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 06d-carta-sube (9.7s)
+  ok 17 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 06e-carta-abre (12.4s)
+  ok 14 [chromium] › tests\e2e\flujo.spec.ts:99:3 › flujo completo › «Obvio siii ♡» también continúa a la celebración y los regalos (47.7s)
+  ok 18 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 06f-carta (17.0s)
+  ok 20 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 06g-carta-final (19.5s)
+  ok 21 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 07a-columpio (2.2s)
+  ok 19 [chromium] › tests\e2e\flujo.spec.ts:109:3 › flujo completo › «Prefiero hablarlo contigo» se ve pero al pulsarlo no pasa nada (29.0s)
+  ok 22 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 360x640 › 360x640 07b-columpio-textos (10.2s)
+  ok 24 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 01a-bienvenida (5.2s)
+  ok 23 [chromium] › tests\e2e\flujo.spec.ts:126:3 › flujo completo › recarga vuelve al inicio sin errores y el reinicio funciona (13.4s)
+  ok 25 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 01b-particulas (9.2s)
+columpio {"a":{"heap":10000000,"nodes":50,"median":16.69999999999891,"p95":16.700000000000728},"b":{"heap":10000000,"nodes":50,"median":16.699999999982538,"p95":16.79999999998836}}
+  ok  1 [chromium] › tests\e2e\columpio.spec.ts:10:1 › el columpio se mantiene estable durante minutos (memoria, DOM y fotogramas) (2.7m)
+  ok 26 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 02a-descenso (3.9s)
+  ok 27 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 02b-atrapa (10.4s)
+  ok 28 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 03-declaracion (5.1s)
+  ok 29 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 03b-me-gustas (4.7s)
+  ok 30 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 04-pregunta (4.2s)
+  ok 31 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 05a-abrazo (6.2s)
+  ok 32 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 05b-celebracion (11.1s)
+  ok 33 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 06a-caja (2.5s)
+  ok 34 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 06b-flores (5.8s)
+  ok 35 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 06c-entrega-ramo (8.3s)
+  ok 36 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 06d-carta-sube (9.6s)
+  ok 37 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 06e-carta-abre (12.4s)
+  ok 38 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 06f-carta (17.0s)
+  ok 39 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 06g-carta-final (19.6s)
+  ok 40 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 07a-columpio (2.2s)
+  ok 41 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 390x844 › 390x844 07b-columpio-textos (10.2s)
+  ok 42 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 01a-bienvenida (5.2s)
+  ok 43 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 01b-particulas (9.2s)
+  ok 44 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 02a-descenso (3.8s)
+  ok 45 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 02b-atrapa (10.5s)
+  ok 46 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 03-declaracion (5.2s)
+  ok 47 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 03b-me-gustas (4.7s)
+  ok 48 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 04-pregunta (4.2s)
+  ok 49 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 05a-abrazo (6.2s)
+  ok 50 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 05b-celebracion (11.2s)
+  ok 51 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 06a-caja (2.6s)
+  ok 52 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 06b-flores (5.9s)
+  ok 53 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 06c-entrega-ramo (8.3s)
+  ok 54 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 06d-carta-sube (9.7s)
+  ok 55 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 06e-carta-abre (12.4s)
+  ok 56 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 06f-carta (17.1s)
+  ok 57 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 06g-carta-final (19.6s)
+  ok 58 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 07a-columpio (2.2s)
+  ok 59 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 768x1024 › 768x1024 07b-columpio-textos (10.2s)
+  ok 60 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 01a-bienvenida (5.2s)
+  ok 61 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 01b-particulas (9.2s)
+  ok 62 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 02a-descenso (3.9s)
+  ok 63 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 02b-atrapa (10.5s)
+  ok 64 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 03-declaracion (5.2s)
+  ok 65 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 03b-me-gustas (4.6s)
+  ok 66 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 04-pregunta (4.2s)
+  ok 67 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 05a-abrazo (6.3s)
+  ok 68 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 05b-celebracion (11.2s)
+  ok 69 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 06a-caja (2.6s)
+  ok 70 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 06b-flores (5.9s)
+  ok 71 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 06c-entrega-ramo (8.3s)
+  ok 72 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 06d-carta-sube (9.7s)
+  ok 73 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 06e-carta-abre (12.4s)
+  ok 74 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 06f-carta (17.1s)
+  ok 75 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 06g-carta-final (19.6s)
+  ok 76 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 07a-columpio (2.2s)
+  ok 77 [chromium] › tests\e2e\capturas.spec.ts:67:7 › capturas 1440x900 › 1440x900 07b-columpio-textos (10.2s)
+
+
+  1) [chromium] › tests\e2e\flujo.spec.ts:52:3 › flujo completo › «Siii ♡»: de principio a fin, con regalos automáticos, carta legible y final del columpio 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('[data-scene="07-columpio"]').getByRole('button')
+    Expected: 0
+    Received: 2
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('[data-scene="07-columpio"]').getByRole('button') with timeout 5000ms
+      - waiting for locator('[data-scene="07-columpio"]').getByRole('button')
+        14 × locator resolved to 2 elements
+           - unexpected value "2"
+
+
+      89 |     await expect(fin.getByText('Estoy feliz de haberte conocido.', { exact: true })).toBeVisible({ timeout: 15_000 });
+      90 |     // sin botones de continuar ni mensajes de fin; no termina ni vuelve al inicio
+    > 91 |     await expect(fin.getByRole('button')).toHaveCount(0);
+         |                                           ^
+      92 |     await page.waitForTimeout(12_000);
+      93 |     expect(await scene(page)).toBe('07-columpio');
+      94 |     const stored = await page.evaluate(() => JSON.stringify(localStorage));
+        at C:\Users\SergioM\Videos\ParaCielo\para-cielo\tests\e2e\flujo.spec.ts:91:43
+
+    Error Context: test-results\flujo-flujo-completo-«Siii-2021c-egible-y-final-del-columpio-chromium\error-context.md
+
+  Slow test file: [chromium] › tests\e2e\capturas.spec.ts (9.9m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  1 failed
+    [chromium] › tests\e2e\flujo.spec.ts:52:3 › flujo completo › «Siii ♡»: de principio a fin, con regalos automáticos, carta legible y final del columpio 
+  76 passed (9.9m)

@@ -1,0 +1,86 @@
+{
+ "m1-jardin": {
+  "seconds": 95.05,
+  "lufs": -19.0
+ },
+ "m2-regalos": {
+  "seconds": 72.0,
+  "lufs": -20.0
+ },
+ "m3-celebracion": {
+  "seconds": 41.63,
+  "lufs": -19.0
+ },
+ "m4-farolillos": {
+  "seconds": 94.05,
+  "lufs": -18.9
+ },
+ "m5-final": {
+  "seconds": 114.0,
+  "lufs": -20.0
+ },
+ "jardin-ambiente": {
+  "seconds": 17.5,
+  "lufs": -28.0
+ },
+ "lago-final": {
+  "seconds": 21.0,
+  "lufs": -34.5
+ },
+ "pasos-muelle": {
+  "seconds": 4.4,
+  "lufs": -28.0
+ },
+ "latido": {
+  "seconds": 1.41,
+  "lufs": -22.6
+ },
+ "particulas": {
+  "seconds": 2.06,
+  "lufs": -15.0
+ },
+ "estrella": {
+  "seconds": 1.82,
+  "lufs": -15.6
+ },
+ "atrapar": {
+  "seconds": 1.03,
+  "lufs": -17.9
+ },
+ "elegir": {
+  "seconds": 0.94,
+  "lufs": -14.3
+ },
+ "celebracion": {
+  "seconds": 1.92,
+  "lufs": -12.8
+ },
+ "lazo": {
+  "seconds": 0.98,
+  "lufs": -22.1
+ },
+ "caja": {
+  "seconds": 1.57,
+  "lufs": -28.2
+ },
+ "florecer": {
+  "seconds": 1.43,
+  "lufs": -13.2
+ },
+ "peluche": {
+  "seconds": 0.49,
+  "lufs": -15.3
+ },
+ "sobre-carta": {
+  "seconds": 2.27,
+  "lufs": -24.6
+ },
+ "farolillo": {
+  "seconds": 2.65,
+  "lufs": -21.2
+ },
+ "subir-bote": {
+  "seconds": 2.58,
+  "lufs": -24.8
+ }
+}

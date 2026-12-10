@@ -1,0 +1,18 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+}
+.tapArea {
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+}
+.small {
+  font-size: clamp(13px, 3.6vw, 16px) !important;
+}
+.full p {
+  margin: 0 0 0.7em;
+  font-size: clamp(16px, 4.4vw, 19px);
+  line-height: 1.45;
+}

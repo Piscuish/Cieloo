@@ -1,0 +1,53 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 16px calc(max(18px, env(safe-area-inset-bottom)) + 6vh);
+  text-align: center;
+  background: radial-gradient(ellipse 80% 22% at 50% 88%, rgba(3, 8, 23, 0.72), transparent 70%);
+}
+.title {
+  margin: 0;
+  font-weight: 600;
+  font-size: clamp(32px, 10vw, 60px);
+  color: #fff3dd;
+  text-shadow:
+    0 0 16px rgba(111, 214, 255, 0.55),
+    3px 3px 0 #07132f;
+  opacity: 0;
+  animation: in 2.4s ease-out var(--t-title) forwards;
+}
+.phrase {
+  margin: 8px 0 0;
+  font-size: clamp(17px, 5vw, 26px);
+  color: #f3a5c4;
+  text-shadow:
+    0 0 12px rgba(243, 165, 196, 0.45),
+    2px 2px 0 #07132f;
+  opacity: 0;
+  animation: in 2.4s ease-out var(--t-phrase) forwards;
+}
+@keyframes in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+    filter: blur(2px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .title,
+  .phrase {
+    animation: none !important;
+    opacity: 1;
+  }
+}

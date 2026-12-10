@@ -1,0 +1,10 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+}
+.tapArea {
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+}

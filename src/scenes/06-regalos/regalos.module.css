@@ -1,0 +1,64 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+}
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+/* capa de la carta en primer plano */
+.letterLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+}
+.letterLayer[hidden] {
+  display: none;
+}
+/* «Continuar» discreto: no compite con la lectura */
+/* centrado SIN transform: el estilo común de los botones usa transform al pasar el
+   ratón y al pulsar; si el centrado dependiera de transform, el botón saltaría de sitio */
+.cont {
+  position: absolute !important;
+  left: 0;
+  right: 0;
+  bottom: max(26px, env(safe-area-inset-bottom));
+  width: fit-content;
+  margin: 0 auto !important;
+  z-index: 2;
+  font-size: clamp(15px, 4vw, 18px) !important;
+  color: #fff3dd !important;
+  background: rgba(58, 16, 38, 0.82) !important;
+  box-shadow:
+    0 -2px 0 0 #f3a5c4,
+    0 2px 0 0 #f3a5c4,
+    -2px 0 0 0 #f3a5c4,
+    2px 0 0 0 #f3a5c4 !important;
+  opacity: 0;
+  animation: contIn 1.2s ease-out forwards;
+}
+.cont:hover,
+.cont:focus-visible {
+  background: rgba(120, 30, 70, 0.9) !important;
+}
+.cont[hidden] {
+  display: none;
+}
+@media (max-height: 520px) {
+  .cont {
+    left: auto;
+    right: max(14px, env(safe-area-inset-right));
+    bottom: 12px;
+    margin: 0 !important;
+  }
+}
+@keyframes contIn {
+  to {
+    opacity: 0.92;
+  }
+}

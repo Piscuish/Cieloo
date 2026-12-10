@@ -1,0 +1,9 @@
+
+Running 4 tests using 1 worker
+
+  ok 1 [chromium] › tests\e2e\flujo.spec.ts:52:3 › flujo completo › «Siii ♡»: de principio a fin, con regalos automáticos, carta legible y final del columpio (1.2m)
+  ok 2 [chromium] › tests\e2e\flujo.spec.ts:102:3 › flujo completo › «Obvio siii ♡» también continúa a la celebración y los regalos (47.6s)
+  ok 3 [chromium] › tests\e2e\flujo.spec.ts:112:3 › flujo completo › «Prefiero hablarlo contigo» se ve pero al pulsarlo no pasa nada (28.9s)
+  ok 4 [chromium] › tests\e2e\flujo.spec.ts:129:3 › flujo completo › recarga vuelve al inicio sin errores y el reinicio funciona (13.3s)
+
+  4 passed (2.7m)

@@ -1,0 +1,9 @@
+
+Running 4 tests using 1 worker
+
+  ok 1 [chromium] › tests\e2e\flujo.spec.ts:52:3 › flujo completo › «Siii ♡»: de principio a fin, con regalos automáticos y carta legible (1.7m)
+  ok 2 [chromium] › tests\e2e\flujo.spec.ts:89:3 › flujo completo › «Obvio siii ♡» también continúa a la celebración y los regalos (49.1s)
+  ok 3 [chromium] › tests\e2e\flujo.spec.ts:99:3 › flujo completo › «Prefiero hablarlo contigo» vuelve al inicio con suavidad y todo reiniciado (44.0s)
+  ok 4 [chromium] › tests\e2e\flujo.spec.ts:118:3 › flujo completo › recarga vuelve al inicio sin errores y el reinicio funciona (13.3s)
+
+  4 passed (3.5m)

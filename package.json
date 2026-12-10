@@ -1,0 +1,29 @@
+{
+  "name": "para-cielo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Para Cielo — cortometraje romántico interactivo en pixel art (sitio privado, no publicar sin autorización).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "playwright test",
+    "art": "python tools/art/build_all.py",
+    "audio:process": "python tools/audio/process_audio.py"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "jsdom": "^31.1.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource/dancing-script": "^5.3.1",
+    "@fontsource/pixelify-sans": "^5.3.1"
+  }
+}

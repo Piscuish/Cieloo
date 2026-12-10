@@ -1,0 +1,150 @@
+{
+ "flow_id": "GhfHcx1NCIO49r3Ox2yG",
+ "note": "Generaciones únicas de ElevenLabs (una toma). No regenerar: cada ejecución cobra créditos. Presupuesto autorizado 7.500; coste real 4.398 (3.428 en v1.0 + 970 en v1.4 para el final del columpio).",
+ "items": [
+  {
+   "file": "music/m1-jardin.mp3",
+   "node": "77idgVDEFQ2alX8EKDNB",
+   "gen": "C4kNsRauZNVqbQmbZmlj",
+   "credits": 750
+  },
+  {
+   "file": "music/m2-regalos.mp3",
+   "node": "dEAtoo44xlRkUSNKvUaw",
+   "gen": "5XawtS7TzXw9990FwKwU",
+   "credits": 562
+  },
+  {
+   "file": "music/m3-celebracion.mp3",
+   "node": "jbjQGo3OCV3X3WcvbyZq",
+   "gen": "wN15FAk2NyH9N2VZj9bh",
+   "credits": 338
+  },
+  {
+   "file": "music/m4-farolillos.mp3",
+   "node": "L7JwmCGZSqtUkjySUNsp",
+   "gen": "fUjWckfszuE3jeRXdTRh",
+   "credits": 750
+  },
+  {
+   "file": "music/m5-final.mp3",
+   "node": "HrTpDqhKHg8QhxmpHECA",
+   "gen": "4sOlRvx0O9xxchsUxXnX",
+   "credits": 900
+  },
+  {
+   "file": "sfx/latido.mp3",
+   "node": "AelVXohqoz346UgDXw6A",
+   "gen": "fKKIGuVgQ5bgn8CYjrU1",
+   "credits": 2
+  },
+  {
+   "file": "sfx/particulas.mp3",
+   "node": "jbm0YclpF8se3AdpswMV",
+   "gen": "xOgGxeUUdMSLdA8uXNKa",
+   "credits": 4
+  },
+  {
+   "file": "sfx/estrella.mp3",
+   "node": "9tNiGiQcOpNIlX6ttHPG",
+   "gen": "gqEqrDe9vMlnLJZz62l6",
+   "credits": 5
+  },
+  {
+   "file": "sfx/atrapar.mp3",
+   "node": "5UMo6Nfq17jrui7STI52",
+   "gen": "iKZiryAwr3vUpQJLPmtU",
+   "credits": 2
+  },
+  {
+   "file": "sfx/jardin-ambiente.mp3",
+   "node": "UqSLar5n2ZijrSKfJ4fL",
+   "gen": "jV5IdcnIQ7Jk7oTVHbUB",
+   "credits": 33
+  },
+  {
+   "file": "sfx/elegir.mp3",
+   "node": "K5EHfdos62RYMLGO3wMS",
+   "gen": "lVradQugJ6JF5RJAwnrf",
+   "credits": 2
+  },
+  {
+   "file": "sfx/celebracion.mp3",
+   "node": "PemYXjtpCeVS0bUhxIXM",
+   "gen": "zFsxDI0ch9kQddibZMJT",
+   "credits": 5
+  },
+  {
+   "file": "sfx/lazo.mp3",
+   "node": "74J9TyYx6VDNMwS4zZCv",
+   "gen": "2EA6K4uzFxmEg0cOAjyQ",
+   "credits": 2
+  },
+  {
+   "file": "sfx/caja.mp3",
+   "node": "17D6CVJCOmDQhskgdklT",
+   "gen": "YNnPEsEtOCnNpS8IqH6F",
+   "credits": 3
+  },
+  {
+   "file": "sfx/florecer.mp3",
+   "node": "pz6VmltGo5sFUW9VgL7w",
+   "gen": "9XxfPKIBrhH1u5Srr4yF",
+   "credits": 4
+  },
+  {
+   "file": "sfx/peluche.mp3",
+   "node": "5XB0XI3YUDdx8e03EMpf",
+   "gen": "DwyCnMRwieY39UcW7Y5D",
+   "credits": 2
+  },
+  {
+   "file": "sfx/sobre-carta.mp3",
+   "node": "8EbmqPeaLWXsW7sQVBCO",
+   "gen": "PzjXOjdwrr9kH8ERc2k5",
+   "credits": 5
+  },
+  {
+   "file": "sfx/farolillo.mp3",
+   "node": "nbdsxrzin07eJy3FXtRC",
+   "gen": "aT60p7MkkbRTIHNmy5R8",
+   "credits": 5
+  },
+  {
+   "file": "sfx/pasos-muelle.mp3",
+   "node": "4dNoUq0X0GF2Q64UgceV",
+   "gen": "X9BrysAnqSNOoPth02yF",
+   "credits": 8
+  },
+  {
+   "file": "sfx/subir-bote.mp3",
+   "node": "MCEgnbydTa31UIEATEGd",
+   "gen": "OdlOknWQ6Uz7fauVnd4p",
+   "credits": 6
+  },
+  {
+   "file": "sfx/lago-final.mp3",
+   "node": "BQCUCP6gE7AszY7wfLl6",
+   "gen": "GPdI1uS3Qaq7P5QSUkw2",
+   "credits": 40
+  },
+  {
+   "file": "music/m6-columpio.mp3",
+   "node": "dFJVTTVZCjujcmYPy48r",
+   "gen": "qbBe3o4zfQ3MH1PQCb6E",
+   "credits": 900
+  },
+  {
+   "file": "sfx/amanecer-columpio.mp3 (ambiente)",
+   "node": "Pkt75NRXqOoKB8p8BBoz",
+   "gen": "bQpxJSAZFbi6qUgxTheJ",
+   "credits": 50
+  },
+  {
+   "file": "sfx/amanecer-columpio.mp3 (cuerda)",
+   "node": "87NaAneuIzc3VqaDjsOG",
+   "gen": "xhm7ZIsQxdBNtor9W7Lm",
+   "credits": 20
+  }
+ ]
+}

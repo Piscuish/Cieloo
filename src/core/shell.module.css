@@ -1,0 +1,85 @@
+.stage {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: #000;
+}
+.bar {
+  position: fixed;
+  top: max(8px, env(safe-area-inset-top));
+  right: max(8px, env(safe-area-inset-right));
+  z-index: 30;
+  display: flex;
+  gap: 8px;
+}
+.iconBtn {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  color: #dff5ff;
+  background: rgba(3, 8, 26, 0.55);
+  box-shadow:
+    0 -2px 0 0 rgba(111, 214, 255, 0.55),
+    0 2px 0 0 rgba(111, 214, 255, 0.55),
+    -2px 0 0 0 rgba(111, 214, 255, 0.55),
+    2px 0 0 0 rgba(111, 214, 255, 0.55);
+  opacity: 0.72;
+  transition: opacity 0.2s;
+}
+.iconBtn:hover,
+.iconBtn:focus-visible {
+  opacity: 1;
+}
+.iconBtn:focus-visible {
+  outline: 3px solid #f3a5c4;
+  outline-offset: 3px;
+}
+.iconBtn[hidden] {
+  display: none;
+}
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.loader[hidden] {
+  display: none;
+}
+.loaderHeart {
+  width: 14px;
+  height: 12px;
+  background: #ef618d;
+  clip-path: polygon(0 20%, 15% 0, 40% 0, 50% 18%, 60% 0, 85% 0, 100% 20%, 100% 50%, 50% 100%, 0 50%);
+  animation: pulse 0.9s ease-in-out infinite;
+  transform: scale(2);
+  image-rendering: pixelated;
+}
+@keyframes pulse {
+  50% {
+    transform: scale(2.5);
+  }
+}
+.confirm {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+.confirm p {
+  margin: 0;
+}
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
